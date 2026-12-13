@@ -1,0 +1,11 @@
+[
+{
+  "modid": "railclimbing",
+  "name": "Rail Climbing",
+  "description": "Climb on Immersive Railroading trains: crawl on the roof and hang on the side.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "authorList": [],
+  "dependencies": ["immersiverailroading"]
+}
+]
